@@ -1,0 +1,24 @@
+.card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 10px 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.taskName {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.95rem;
+  color: #222;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  line-height: 1.4;
+  font-family: inherit;
+}
+
+.taskName:hover {
+  color: #3a6ea5;
+  text-decoration: underline;
+}

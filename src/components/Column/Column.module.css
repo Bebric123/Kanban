@@ -1,0 +1,30 @@
+.column {
+  background-color: #e8edf2;
+  border-radius: 10px;
+  padding: 16px;
+  min-width: 240px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.columnTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 4px 0;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .column {
+    min-width: 100%;
+  }
+}
